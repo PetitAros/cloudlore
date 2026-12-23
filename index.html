@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cloudlore: guess the SkyBlock item</title>
+    <meta
+      name="claude:search"
+      content="Cloudlore, a fan-made guessing game for Hypixel SkyBlock players. Each round shows an item tooltip with the name hidden, and you type which item it is, unlocking clues if you're stuck. It has a daily item that is the same for everyone, a 10-item classic mode and an endless survival mode with lives. Soft pixel-art sky in peach and teal, like a Wordle-style daily quiz."
+    />
+    <meta name="description" content="Read the tooltip, name the item. A fan-made daily quiz for SkyBlock players." />
+    <meta name="theme-color" content="#f8d3bf" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#17292e" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=Jersey+15&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" id="skip" href="#stage">Skip to content</a>
+    <div class="sky" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="sun"></div>
+      <div class="clouds far"></div>
+      <div class="clouds mid"></div>
+      <div class="clouds near"></div>
+    </div>
+    <header>
+      <a id="home" class="home" href="#" aria-label="Cloudlore, home"><img src="/logo.svg" alt="" width="48" height="48" /><span>Cloudlore</span></a>
+      <p class="sub" id="sub"></p>
+      <div class="score" id="score" role="group" aria-label="Score"></div>
+    </header>
+    <main>
+      <div id="stage"></div>
+      <!-- Screen readers read out what is written here: guesses, new clues, results. -->
+      <p class="sr" id="live" role="status"></p>
+      <aside class="ad" id="ad" aria-label="Advertisement" hidden></aside>
+      <p class="note">
+        Fan-made quiz, not affiliated with Hypixel. Item data comes from community sources and may
+        lag behind game updates.
+      </p>
+      <nav class="legal-links" id="legal-links" aria-label="Legal">
+        <a href="#terms">Terms of use</a>
+        <a href="#privacy">Privacy and cookies</a>
+      </nav>
+    </main>
+    <section class="cookies" id="cookies" aria-label="Cookie choice" hidden>
+      <p>
+        <b>Can we count your visit?</b>
+        If you accept, Google Analytics sets cookies to measure visits. The game works the same if
+        you refuse. <a href="#privacy">Learn more</a>
+      </p>
+      <div class="row">
+        <button class="btn choice" type="button" id="cookies-no">Refuse</button>
+        <button class="btn choice" type="button" id="cookies-yes">Accept</button>
+      </div>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+    <!-- Ko-fi button. Async, so the game still starts if Ko-fi is slow or blocked. -->
+    <script>
+      function drawKofi() {
+        kofiWidgetOverlay.draw('petit_aros', {
+          'type': 'floating-chat',
+          'floating-chat.donateButton.text': 'Support me',
+          'floating-chat.donateButton.background-color': '#794bc4',
+          'floating-chat.donateButton.text-color': '#fff',
+        });
+        for (const frame of document.querySelectorAll('iframe[id^="kofi"]')) frame.title = 'Support Cloudlore on Ko-fi';
+      }
+    </script>
+    <script async src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js" onload="drawKofi()"></script>
+  </body>
+</html>
