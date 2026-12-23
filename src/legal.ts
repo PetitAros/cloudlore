@@ -18,7 +18,9 @@ export function termsPage({ ads, publisher, contact, contactUrl, host }: LegalIn
     <h2>The game</h2>
     <p>Cloudlore is a free quiz made by a fan. There is no account, and nothing to buy or win.${ads ? ' A small advertisement helps pay for hosting.' : ''} It may change, pause or stop at any time.</p>
     <h2>Not an official product</h2>
-    <p>Cloudlore is not affiliated with, or approved by, Hypixel, Mojang or Microsoft. Their names, and the names and descriptions of items, belong to their owners and are only used to identify what the quiz is about.</p>
+    <p>Cloudlore is not affiliated with or endorsed by Hypixel. It is not an official Minecraft product, and is not approved by or associated with Mojang or Microsoft. Their names, and the names and descriptions of items, belong to their owners and are only used to identify what the quiz is about. If you own something shown here and want it changed or removed, write to ${link(contact, contactUrl)}.</p>
+    <h2>Credits</h2>
+    <p>Item data is adapted from <a href="https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO" rel="noopener">NotEnoughUpdates-REPO</a>, copyright (c) 2020 Moulberry, under the MIT License. Read the <a href="./third-party-notices.txt">full notice</a>. The lettering uses the fonts <a href="https://fonts.google.com/specimen/Jersey+15" rel="noopener">Jersey 15</a> and <a href="https://fonts.google.com/specimen/Figtree" rel="noopener">Figtree</a>, from Google Fonts.</p>
     <h2>Our own work</h2>
     <p>The Cloudlore logo, pixel art and design belong to the publisher. You are welcome to share your results, screenshots and videos of the game.</p>
     <h2>Fair use</h2>

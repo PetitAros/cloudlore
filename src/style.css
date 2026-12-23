@@ -235,6 +235,7 @@ form { position: relative; }
 .note { color: var(--dim); font-size: 14px; margin: 40px auto 0; max-width: 62ch; text-align: center; text-wrap: balance; }
 
 /* Legal pages, their links, and the cookie choice */
+.note a { color: inherit; text-underline-offset: 3px; }
 .legal-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; margin-top: 8px; font-size: 14px; }
 .legal-links a, .legal-links button { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .legal { max-width: 720px; margin: 32px auto 0; padding: 28px clamp(18px, 5vw, 44px); background: var(--paper); box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge); overflow-wrap: anywhere; }

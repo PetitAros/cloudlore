@@ -50,6 +50,7 @@ const info = { gaId: '', ads: false, publisher: '<b>Me</b>', contact: '', contac
 assert(privacyPage(info).includes('sets no cookies') && privacyPage({ ...info, gaId: 'G-ABC' }).includes('_ga_ABC'), 'the privacy page matches the analytics setting');
 assert(!privacyPage(info).includes('AdSense') && privacyPage({ ...info, ads: true }).includes('AdSense') && !privacyPage({ ...info, ads: true }).includes('sets no cookies'), 'the privacy page matches the ads setting');
 assert(termsPage({ ...info, contact: 'Me', contactUrl: 'mailto:a@b.c' }).includes('<a href="mailto:a@b.c" rel="noopener">Me</a>'), 'the contact is a link');
+assert(['Moulberry', 'MIT License', 'third-party-notices.txt', 'not an official Minecraft product'].every((t) => termsPage(info).includes(t)), 'credits and disclaimers are shown');
 assert(termsPage(info).includes('&lt;b&gt;Me') && termsPage(info).includes('to be completed'), 'owner details are escaped, missing ones are flagged');
 // Streak
 import { currentStreak } from '../src/game';

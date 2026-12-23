@@ -59,6 +59,7 @@ counts) a Google Analytics 4 measurement ID. Missing details are highlighted on 
   changes based on browser history events": the site reports its own screens.
 - Ads work the same way: nothing shows until both AdSense IDs are set. See below.
 - Changing what is collected means updating `src/legal.ts` too.
+- The item data's MIT licence notice is in `public/third-party-notices.txt`. Keep it, and add any new source there.
 
 ### Ads (Google AdSense)
 
@@ -130,7 +131,7 @@ src/combobox.ts                the guess box and its suggestion list
 src/sprites.ts                 pixel art, drawn as text -> SVG
 src/main.ts                    menu, routing (#daily/#days/#classic/#survival), rendering
 src/style.css                  look
-public/                        logo, favicon and sky, written by the two scripts above
+public/                        logo, favicon and sky, written by the two scripts above, and third-party notices
 DESIGN.md                      visual identity: idea, colours, type, rules
 tests/game.test.ts             logic tests (npm test)
 ```
