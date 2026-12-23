@@ -41,7 +41,7 @@ file, its rules are strict.
   a folder only when several files belong together.
 - Keep `src/` flat while it stays easy to scan.
 - Keep it a static site with no backend. Discuss runtime dependencies before adding them; there are none today
-  apart from the Ko-fi button in `index.html` and optional Google Analytics and AdSense.
+  apart from optional Google Analytics and AdSense. The Ko-fi button is a plain link; do not bring its script back.
 
 ## Handle with care
 

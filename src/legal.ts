@@ -65,7 +65,7 @@ export function privacyPage({ gaId, ads, publisher, contact, contactUrl }: Legal
     <p>Your games, streak and best scores${gaId ? ', and your cookie choice,' : ''} are saved in your browser. They are needed for the game to work and are never sent to us. Clearing this site's data in your browser deletes them.</p>
     ${analytics}${advertising}
     <h2>Other services</h2>
-    <p>To show the page, your browser contacts our host, Google Fonts (lettering) and Ko-fi (the support button). As with any website, they receive your IP address. If you open the Ko-fi panel, Ko-fi may set its own cookies under its own privacy policy.</p>
+    <p>To show the page, your browser contacts our host and Google Fonts (lettering). As with any website, they receive your IP address. The support button is a plain link: Ko-fi is only contacted if you click it, and its own privacy policy then applies.</p>
     <h2>Your rights</h2>
     <p>You can ask to see, correct or delete data about you, or object to its use, by writing to ${link(contact, contactUrl)}. You can also complain to your data protection authority; in France that is the <a href="https://www.cnil.fr/en" rel="noopener">CNIL</a>.</p>
     <p>See also the <a href="#terms">Terms of use</a>.</p>`;

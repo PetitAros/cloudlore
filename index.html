@@ -49,6 +49,16 @@
         <a href="#privacy">Privacy and cookies</a>
       </nav>
     </main>
+    <!-- A plain link, so Ko-fi is only contacted when someone clicks it. -->
+    <aside class="support" aria-label="Support">
+      <a href="https://ko-fi.com/petit_aros" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 11 9" width="33" height="27" shape-rendering="crispEdges" aria-hidden="true">
+          <path fill="#fff" d="M0 0h9v1h2v5h-2v1h-1v1h-7v-1h-1zM9 2v3h1v-3z" fill-rule="evenodd" />
+          <path fill="#ff5e5b" d="M2 2h2v1h1v-1h2v2h-1v1h-1v1h-1v-1h-1v-1h-1z" />
+        </svg>
+        Support me<span class="sr"> on Ko-fi (opens in a new tab)</span>
+      </a>
+    </aside>
     <section class="cookies" id="cookies" aria-label="Cookie choice" hidden>
       <p>
         <b>Can we count your visit?</b>
@@ -61,18 +71,5 @@
       </div>
     </section>
     <script type="module" src="/src/main.ts"></script>
-    <!-- Ko-fi button. Async, so the game still starts if Ko-fi is slow or blocked. -->
-    <script>
-      function drawKofi() {
-        kofiWidgetOverlay.draw('petit_aros', {
-          'type': 'floating-chat',
-          'floating-chat.donateButton.text': 'Support me',
-          'floating-chat.donateButton.background-color': '#794bc4',
-          'floating-chat.donateButton.text-color': '#fff',
-        });
-        for (const frame of document.querySelectorAll('iframe[id^="kofi"]')) frame.title = 'Support Cloudlore on Ko-fi';
-      }
-    </script>
-    <script async src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js" onload="drawKofi()"></script>
   </body>
 </html>

@@ -256,10 +256,12 @@ form { position: relative; }
 .choice { --f: var(--butter); --l: var(--butter-lip); --b: var(--tip-rim); flex: 1; color: #24444a; }
 .asking main { padding-bottom: 260px; }
 
+.support a { position: fixed; z-index: 5; left: 20px; bottom: 20px; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 6px 16px; font: 23px/1 'Jersey 15', ui-monospace, monospace; color: #fff; background: #794bc4; text-decoration: none; box-shadow: 0 -4px #24444a, 0 4px #24444a, -4px 0 #24444a, 4px 0 #24444a; }
+.support a:hover { background: #6a3fb0; }
 /* Ko-fi floats bottom left. Where it would cover the guess buttons, keep it to the title screen. */
 @media (max-width: 1000px) {
-  body.asking [class*="floatingchat-container-wrap"] { display: none !important; }
-  body:not(.title) [class*="floatingchat-container-wrap"] { display: none !important; }
+  body.asking .support { display: none; }
+  body:not(.title) .support { display: none; }
   .title main { padding-bottom: 120px; }
 }
 @media (max-width: 760px) {
@@ -276,7 +278,7 @@ form { position: relative; }
 }
 /* Windows high contrast removes shadows and backgrounds, which draw every border here */
 @media (forced-colors: active) {
-  .mode, .btn, #guess, .tip, .slot, .end, .result, .try, .day, .streak, .tag, .days, .legal, .list, .cookies { border: 2px solid; }
+  .mode, .btn, #guess, .tip, .slot, .end, .result, .try, .day, .streak, .tag, .days, .legal, .list, .cookies, .support a { border: 2px solid; }
   .option[aria-selected=true] { outline: 2px solid Highlight; outline-offset: -2px; }
   .dot, .hidden, .mask, .locked::before { forced-color-adjust: none; }
   .sky { display: none; }
