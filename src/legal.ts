@@ -20,7 +20,7 @@ export function termsPage({ ads, publisher, contact, contactUrl, host }: LegalIn
     <h2>Not an official product</h2>
     <p>Cloudlore is not affiliated with or endorsed by Hypixel. It is not an official Minecraft product, and is not approved by or associated with Mojang or Microsoft. Their names, and the names and descriptions of items, belong to their owners and are only used to identify what the quiz is about. If you own something shown here and want it changed or removed, write to ${link(contact, contactUrl)}.</p>
     <h2>Credits</h2>
-    <p>Item data is adapted from <a href="https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO" rel="noopener">NotEnoughUpdates-REPO</a>, copyright (c) 2020 Moulberry, under the MIT License. Read the <a href="./third-party-notices.txt">full notice</a>. The lettering uses the fonts <a href="https://fonts.google.com/specimen/Jersey+15" rel="noopener">Jersey 15</a> and <a href="https://fonts.google.com/specimen/Figtree" rel="noopener">Figtree</a>, from Google Fonts.</p>
+    <p>Item data is adapted from <a href="https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO" rel="noopener">NotEnoughUpdates-REPO</a>, copyright (c) 2020 Moulberry, under the MIT License. Read the <a href="./third-party-notices.txt">full notice</a>. The lettering uses two fonts under the SIL Open Font License: <a href="https://github.com/scfried/soft-type-jersey" rel="noopener">Jersey 15</a> (<a href="./fonts/jersey-15-OFL.txt">Jersey 15 licence</a>) and <a href="https://github.com/erikdkennedy/figtree" rel="noopener">Figtree</a> (<a href="./fonts/figtree-OFL.txt">Figtree licence</a>).</p>
     <h2>Our own work</h2>
     <p>The Cloudlore logo, pixel art and design belong to the publisher. You are welcome to share your results, screenshots and videos of the game.</p>
     <h2>Fair use</h2>
@@ -65,7 +65,7 @@ export function privacyPage({ gaId, ads, publisher, contact, contactUrl }: Legal
     <p>Your games, streak and best scores${gaId ? ', and your cookie choice,' : ''} are saved in your browser. They are needed for the game to work and are never sent to us. Clearing this site's data in your browser deletes them.</p>
     ${analytics}${advertising}
     <h2>Other services</h2>
-    <p>To show the page, your browser contacts our host and Google Fonts (lettering). As with any website, they receive your IP address. The support button is a plain link: Ko-fi is only contacted if you click it, and its own privacy policy then applies.</p>
+    <p>To show the page, your browser contacts our host. As with any website, it receives your IP address. The support button is a plain link: Ko-fi is only contacted if you click it, and its own privacy policy then applies.</p>
     <h2>Your rights</h2>
     <p>You can ask to see, correct or delete data about you, or object to its use, by writing to ${link(contact, contactUrl)}. You can also complain to your data protection authority; in France that is the <a href="https://www.cnil.fr/en" rel="noopener">CNIL</a>.</p>
     <p>See also the <a href="#terms">Terms of use</a>.</p>`;

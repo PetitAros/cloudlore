@@ -1,4 +1,7 @@
 /* Identity and usage notes: DESIGN.md */
+/* Served from our own site, so visitors' browsers never contact a font service. */
+@font-face { font-family: 'Figtree'; font-weight: 400 700; font-display: swap; src: url('/fonts/figtree.woff2') format('woff2'); }
+@font-face { font-family: 'Jersey 15'; font-display: swap; src: url('/fonts/jersey-15.woff2') format('woff2'); }
 :root {
   color-scheme: light;
   --px: 4px;

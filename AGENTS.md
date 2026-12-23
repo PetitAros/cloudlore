@@ -28,7 +28,7 @@ file, its rules are strict.
 | `src/storage.ts` | The only place that touches `localStorage` |
 | `src/main.ts` | The page: routing, rendering, events. Only it and `combobox.ts` touch the DOM |
 | `src/style.css` | All styles; follow `DESIGN.md` for look and wording |
-| `public/` | Static files copied as is; the art comes from `scripts/make-logo.mjs` and `scripts/make-sky.mjs`. `third-party-notices.txt` holds required licence notices |
+| `public/` | Static files copied as is; the art comes from `scripts/make-logo.mjs` and `scripts/make-sky.mjs`. `third-party-notices.txt` holds required licence notices; `fonts/` holds our two fonts with their licences |
 | `src/data/` | Generated data, never edited by hand |
 | `scripts/` | Node scripts run by hand, not shipped in the app |
 | `tests/` | Logic tests |

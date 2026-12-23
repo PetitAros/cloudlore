@@ -131,7 +131,7 @@ src/combobox.ts                the guess box and its suggestion list
 src/sprites.ts                 pixel art, drawn as text -> SVG
 src/main.ts                    menu, routing (#daily/#days/#classic/#survival), rendering
 src/style.css                  look
-public/                        logo, favicon and sky, written by the two scripts above, and third-party notices
+public/                        logo, favicon and sky, written by the two scripts above, fonts, and third-party notices
 DESIGN.md                      visual identity: idea, colours, type, rules
 tests/game.test.ts             logic tests (npm test)
 ```
