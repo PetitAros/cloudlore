@@ -44,11 +44,12 @@ npm run build         # type-check + production build into dist/
 npm run fetch-items   # refresh the big item list (see below)
 ```
 
-`dist/` is a static site: host it for free on GitHub Pages, Netlify, Cloudflare Pages, etc.
+`dist/` is a static site. Every push to `main` is tested, built and published to
+https://petitaros.github.io/cloudlore/ by `.github/workflows/deploy.yml`.
 
 ## Before publishing: legal pages and analytics
 
-Fill in `src/config.ts`: your name or alias, a contact address, the host, and (if you want visit
+Check `src/config.ts`: your name or alias, a contact (update it with the domain's email address), the host, and (if you want visit
 counts) a Google Analytics 4 measurement ID. Missing details are highlighted on the legal pages.
 
 - Without an ID there is no analytics and no cookie banner.
