@@ -8,8 +8,9 @@ export const ADS_CLIENT: string = import.meta.env.VITE_ADS_CLIENT ?? '';
 export const ADS_SLOT: string = import.meta.env.VITE_ADS_SLOT ?? '';
 
 /** Name or alias of whoever runs the site. */
-export const PUBLISHER = '';
-/** Public contact address. */
-export const CONTACT = '';
+export const PUBLISHER = 'PetitAros';
+/** Public contact, and where it links to ("mailto:..." for an email address). */
+export const CONTACT = '@PetitAros on GitHub';
+export const CONTACT_URL = 'https://github.com/PetitAros';
 /** Name and address of the company hosting the site. */
-export const HOST = '';
+export const HOST = 'GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States';

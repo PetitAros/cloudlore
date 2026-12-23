@@ -1,18 +1,20 @@
 import { CONSENT_DAYS } from './consent';
 
-export interface LegalInfo { gaId: string; ads: boolean; publisher: string; contact: string; host: string }
+export interface LegalInfo { gaId: string; ads: boolean; publisher: string; contact: string; contactUrl: string; host: string }
 
 const UPDATED = '23 December 2026';
 const MISSING = '<mark>to be completed before publishing</mark>';
 const esc = (s: string): string => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const or = (s: string): string => (s ? esc(s) : MISSING);
+const link = (text: string, url: string): string =>
+  text && url ? `<a href="${esc(url).replace(/"/g, '&quot;')}" rel="noopener">${esc(text)}</a>` : or(text);
 
-export function termsPage({ ads, publisher, contact, host }: LegalInfo): string {
+export function termsPage({ ads, publisher, contact, contactUrl, host }: LegalInfo): string {
   return `
     <h1>Terms of use</h1>
     <p>Last updated ${UPDATED}. By playing Cloudlore you accept these terms.</p>
     <h2>Who runs this site</h2>
-    <p>Publisher: ${or(publisher)}<br>Contact: ${or(contact)}<br>Hosting: ${or(host)}</p>
+    <p>Publisher: ${or(publisher)}<br>Contact: ${link(contact, contactUrl)}<br>Hosting: ${or(host)}</p>
     <h2>The game</h2>
     <p>Cloudlore is a free quiz made by a fan. There is no account, and nothing to buy or win.${ads ? ' A small advertisement helps pay for hosting.' : ''} It may change, pause or stop at any time.</p>
     <h2>Not an official product</h2>
@@ -30,7 +32,7 @@ export function termsPage({ ads, publisher, contact, host }: LegalInfo): string 
     <p>See also <a href="#privacy">Privacy and cookies</a>.</p>`;
 }
 
-export function privacyPage({ gaId, ads, publisher, contact }: LegalInfo): string {
+export function privacyPage({ gaId, ads, publisher, contact, contactUrl }: LegalInfo): string {
   const analytics = gaId
     ? `
     <h2>Google Analytics, only if you accept</h2>
@@ -63,6 +65,6 @@ export function privacyPage({ gaId, ads, publisher, contact }: LegalInfo): strin
     <h2>Other services</h2>
     <p>To show the page, your browser contacts our host, Google Fonts (lettering) and Ko-fi (the support button). As with any website, they receive your IP address. If you open the Ko-fi panel, Ko-fi may set its own cookies under its own privacy policy.</p>
     <h2>Your rights</h2>
-    <p>You can ask to see, correct or delete data about you, or object to its use, by writing to ${or(contact)}. You can also complain to your data protection authority; in France that is the <a href="https://www.cnil.fr/en" rel="noopener">CNIL</a>.</p>
+    <p>You can ask to see, correct or delete data about you, or object to its use, by writing to ${link(contact, contactUrl)}. You can also complain to your data protection authority; in France that is the <a href="https://www.cnil.fr/en" rel="noopener">CNIL</a>.</p>
     <p>See also the <a href="#terms">Terms of use</a>.</p>`;
 }

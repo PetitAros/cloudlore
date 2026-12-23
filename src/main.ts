@@ -6,7 +6,7 @@ import {
   newSession, nextClue, nextRound, verdict,
 } from './game';
 import { attachCombobox } from './combobox';
-import { CONTACT, GA_ID, HOST, PUBLISHER } from './config';
+import { CONTACT, CONTACT_URL, GA_ID, HOST, PUBLISHER } from './config';
 import { currentConsent } from './consent';
 import { ANSWERS, HAS_GENERATED, POOL, normalize } from './pool';
 import { LAUNCH, addDays, dateKey, dayNumber, isPlayable, monthCells, msUntilMidnight, parseDay } from './rng';
@@ -159,7 +159,7 @@ function renderMenu(): void {
 
 function renderLegal(page: 'terms' | 'privacy'): void {
   setTitle(page === 'terms' ? 'Terms of use' : 'Privacy and cookies');
-  const info = { gaId: GA_ID, ads: HAS_ADS, publisher: PUBLISHER, contact: CONTACT, host: HOST };
+  const info = { gaId: GA_ID, ads: HAS_ADS, publisher: PUBLISHER, contact: CONTACT, contactUrl: CONTACT_URL, host: HOST };
   $('sub').textContent = '';
   $('score').innerHTML = '';
   stage.innerHTML = `<article class="legal">${page === 'terms' ? termsPage(info) : privacyPage(info)}</article>`;

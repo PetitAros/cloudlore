@@ -46,9 +46,10 @@ const day = 86_400_000;
 assert(currentConsent(null, 0) === null && currentConsent({ analytics: true }, 0) === null, 'no saved choice means ask');
 assert(currentConsent({ analytics: true, at: 0 }, 179 * day) === true && currentConsent({ analytics: false, at: 0 }, 179 * day) === false, 'a choice is remembered');
 assert(currentConsent({ analytics: true, at: 0 }, 180 * day) === null && currentConsent({ analytics: false, at: 0 }, 180 * day) === null, 'a choice expires after six months');
-const info = { gaId: '', ads: false, publisher: '<b>Me</b>', contact: '', host: 'Host' };
+const info = { gaId: '', ads: false, publisher: '<b>Me</b>', contact: '', contactUrl: '', host: 'Host' };
 assert(privacyPage(info).includes('sets no cookies') && privacyPage({ ...info, gaId: 'G-ABC' }).includes('_ga_ABC'), 'the privacy page matches the analytics setting');
 assert(!privacyPage(info).includes('AdSense') && privacyPage({ ...info, ads: true }).includes('AdSense') && !privacyPage({ ...info, ads: true }).includes('sets no cookies'), 'the privacy page matches the ads setting');
+assert(termsPage({ ...info, contact: 'Me', contactUrl: 'mailto:a@b.c' }).includes('<a href="mailto:a@b.c" rel="noopener">Me</a>'), 'the contact is a link');
 assert(termsPage(info).includes('&lt;b&gt;Me') && termsPage(info).includes('to be completed'), 'owner details are escaped, missing ones are flagged');
 // Streak
 import { currentStreak } from '../src/game';
