@@ -13,4 +13,4 @@ export const PUBLISHER = 'PetitAros';
 export const CONTACT = 'contact@cloud-lore.app';
 export const CONTACT_URL = 'mailto:contact@cloud-lore.app';
 /** Name and address of the company hosting the site. */
-export const HOST = 'GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States';
+export const HOST = 'Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, United States';
