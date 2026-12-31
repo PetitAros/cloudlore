@@ -49,7 +49,7 @@ https://petitaros.github.io/cloudlore/ by `.github/workflows/deploy.yml`.
 
 ## Before publishing: legal pages and analytics
 
-Check `src/config.ts`: your name or alias, a contact (update it with the domain's email address), the host, and (if you want visit
+Check `src/config.ts`: your name or alias, a contact, the host, and (if you want visit
 counts) a Google Analytics 4 measurement ID. Missing details are highlighted on the legal pages.
 
 - Without an ID there is no analytics and no cookie banner.
