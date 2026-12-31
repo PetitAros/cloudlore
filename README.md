@@ -44,8 +44,8 @@ npm run build         # type-check + production build into dist/
 npm run fetch-items   # refresh the big item list (see below)
 ```
 
-`dist/` is a static site. Every push to `main` is tested, built and published to
-https://petitaros.github.io/cloudlore/ by `.github/workflows/deploy.yml`.
+`dist/` is a static site, hosted on Cloudflare at https://cloud-lore.app/. Its build command should be
+`npm test && npm run build`, so a failing test stops the deployment.
 
 ## Before publishing: legal pages and analytics
 
